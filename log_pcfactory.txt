@@ -1,0 +1,532 @@
+2025-08-21 01:53:55,267 [INFO] \U0001f680 Bot PCFactory iniciado. Intervalo 60s, min desc 70.0%
+2025-08-21 01:53:55,315 [INFO] ====== WebDriver manager ======
+2025-08-21 01:53:56,262 [INFO] Get LATEST chromedriver version for google-chrome
+2025-08-21 01:53:56,705 [INFO] Get LATEST chromedriver version for google-chrome
+2025-08-21 01:53:57,096 [INFO] Driver [C:\Users\braue\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 01:53:58,418 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:04,152 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:04,177 [INFO] Cards detectados: 12
+2025-08-21 01:54:05,850 [INFO] Avanzando a página 2 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=2
+2025-08-21 01:54:08,193 [INFO] Procesando página 2 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:08,230 [INFO] Cards detectados: 12
+2025-08-21 01:54:10,098 [INFO] Avanzando a página 3 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=3
+2025-08-21 01:54:12,019 [INFO] Procesando página 3 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:12,055 [INFO] Cards detectados: 12
+2025-08-21 01:54:13,605 [INFO] Avanzando a página 4 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=4
+2025-08-21 01:54:16,159 [INFO] Procesando página 4 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:16,201 [INFO] Cards detectados: 12
+2025-08-21 01:54:19,192 [INFO] Avanzando a página 5 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=5
+2025-08-21 01:54:22,389 [INFO] Procesando página 5 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:22,437 [INFO] Cards detectados: 12
+2025-08-21 01:54:24,054 [INFO] Avanzando a página 6 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=6
+2025-08-21 01:54:26,493 [INFO] Procesando página 6 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:26,522 [INFO] Cards detectados: 12
+2025-08-21 01:54:31,752 [INFO] Avanzando a página 7 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=7
+2025-08-21 01:54:33,620 [INFO] Procesando página 7 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:33,706 [INFO] Cards detectados: 12
+2025-08-21 01:54:36,827 [INFO] Avanzando a página 8 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=8
+2025-08-21 01:54:41,231 [INFO] Procesando página 8 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:41,254 [INFO] Cards detectados: 12
+2025-08-21 01:54:43,013 [INFO] Avanzando a página 9 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=9
+2025-08-21 01:54:46,759 [INFO] Procesando página 9 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:46,777 [INFO] Cards detectados: 12
+2025-08-21 01:54:48,269 [INFO] Avanzando a página 10 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=10
+2025-08-21 01:54:51,620 [INFO] Procesando página 10 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:51,647 [INFO] Cards detectados: 12
+2025-08-21 01:54:53,386 [INFO] Avanzando a página 11 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=11
+2025-08-21 01:54:56,681 [INFO] Procesando página 11 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:54:56,746 [INFO] Cards detectados: 12
+2025-08-21 01:54:58,460 [INFO] Avanzando a página 12 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=12
+2025-08-21 01:55:01,471 [INFO] Procesando página 12 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:01,523 [INFO] Cards detectados: 12
+2025-08-21 01:55:03,148 [INFO] Avanzando a página 13 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=13
+2025-08-21 01:55:06,596 [INFO] Procesando página 13 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:06,614 [INFO] Cards detectados: 12
+2025-08-21 01:55:08,291 [INFO] Avanzando a página 14 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=14
+2025-08-21 01:55:12,112 [INFO] Procesando página 14 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:12,134 [INFO] Cards detectados: 12
+2025-08-21 01:55:13,673 [INFO] Avanzando a página 15 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=15
+2025-08-21 01:55:16,834 [INFO] Procesando página 15 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:16,852 [INFO] Cards detectados: 12
+2025-08-21 01:55:18,382 [INFO] Avanzando a página 16 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=16
+2025-08-21 01:55:21,837 [INFO] Procesando página 16 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:21,888 [INFO] Cards detectados: 12
+2025-08-21 01:55:23,638 [INFO] Avanzando a página 17 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=17
+2025-08-21 01:55:26,863 [INFO] Procesando página 17 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:26,884 [INFO] Cards detectados: 12
+2025-08-21 01:55:28,497 [INFO] Avanzando a página 18 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=18
+2025-08-21 01:55:31,086 [INFO] Procesando página 18 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:31,148 [INFO] Cards detectados: 12
+2025-08-21 01:55:32,709 [INFO] Avanzando a página 19 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=19
+2025-08-21 01:55:35,423 [INFO] Procesando página 19 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:35,441 [INFO] Cards detectados: 12
+2025-08-21 01:55:37,053 [INFO] Avanzando a página 20 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=20
+2025-08-21 01:55:40,104 [INFO] Procesando página 20 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:40,123 [INFO] Cards detectados: 12
+2025-08-21 01:55:41,849 [INFO] Avanzando a página 21 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=21
+2025-08-21 01:55:45,025 [INFO] Procesando página 21 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:45,067 [INFO] Cards detectados: 12
+2025-08-21 01:55:46,610 [INFO] Avanzando a página 22 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=22
+2025-08-21 01:55:49,499 [INFO] Procesando página 22 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:49,518 [INFO] Cards detectados: 12
+2025-08-21 01:55:51,138 [INFO] Avanzando a página 23 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=23
+2025-08-21 01:55:54,650 [INFO] Procesando página 23 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:54,693 [INFO] Cards detectados: 12
+2025-08-21 01:55:56,335 [INFO] Avanzando a página 24 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=24
+2025-08-21 01:55:59,870 [INFO] Procesando página 24 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:55:59,906 [INFO] Cards detectados: 12
+2025-08-21 01:56:01,594 [INFO] Avanzando a página 25 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=25
+2025-08-21 01:56:04,385 [INFO] Procesando página 25 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:04,413 [INFO] Cards detectados: 12
+2025-08-21 01:56:05,960 [INFO] Avanzando a página 26 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=26
+2025-08-21 01:56:09,051 [INFO] Procesando página 26 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:09,103 [INFO] Cards detectados: 12
+2025-08-21 01:56:10,683 [INFO] Avanzando a página 27 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=27
+2025-08-21 01:56:14,588 [INFO] Procesando página 27 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:14,606 [INFO] Cards detectados: 12
+2025-08-21 01:56:16,161 [INFO] Avanzando a página 28 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=28
+2025-08-21 01:56:19,126 [INFO] Procesando página 28 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:19,173 [INFO] Cards detectados: 12
+2025-08-21 01:56:20,728 [INFO] Avanzando a página 29 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=29
+2025-08-21 01:56:24,082 [INFO] Procesando página 29 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:24,130 [INFO] Cards detectados: 12
+2025-08-21 01:56:25,810 [INFO] Avanzando a página 30 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=30
+2025-08-21 01:56:29,599 [INFO] Procesando página 30 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:29,618 [INFO] Cards detectados: 12
+2025-08-21 01:56:31,242 [INFO] Avanzando a página 31 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=31
+2025-08-21 01:56:34,686 [INFO] Procesando página 31 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:34,704 [INFO] Cards detectados: 12
+2025-08-21 01:56:36,273 [INFO] Avanzando a página 32 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=32
+2025-08-21 01:56:39,340 [INFO] Procesando página 32 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:39,365 [INFO] Cards detectados: 12
+2025-08-21 01:56:40,940 [INFO] Avanzando a página 33 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=33
+2025-08-21 01:56:43,635 [INFO] Procesando página 33 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:43,675 [INFO] Cards detectados: 12
+2025-08-21 01:56:44,786 [WARNING] sendPhoto devolvió 400: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 338"}
+2025-08-21 01:56:46,629 [INFO] Avanzando a página 34 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=34
+2025-08-21 01:56:50,175 [INFO] Procesando página 34 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:50,219 [INFO] Cards detectados: 12
+2025-08-21 01:56:51,818 [INFO] Avanzando a página 35 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=35
+2025-08-21 01:56:54,818 [INFO] Procesando página 35 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:54,837 [INFO] Cards detectados: 12
+2025-08-21 01:56:56,429 [INFO] Avanzando a página 36 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=36
+2025-08-21 01:56:59,791 [INFO] Procesando página 36 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:56:59,813 [INFO] Cards detectados: 7
+2025-08-21 01:57:00,739 [INFO] No hay más páginas en esta categoría.
+2025-08-21 01:57:00,740 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/componentes-y-perifericos?size=12
+2025-08-21 01:57:03,832 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/componentes-y-perifericos?size=12
+2025-08-21 01:57:34,232 [INFO] Timeout esperando productos.
+2025-08-21 01:57:34,232 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/celulares-y-smartwatches?size=12
+2025-08-21 01:57:37,532 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/celulares-y-smartwatches?size=12
+2025-08-21 01:58:07,541 [INFO] Timeout esperando productos.
+2025-08-21 01:58:07,541 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/consolas-y-videojuegos?size=12
+2025-08-21 01:58:10,033 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/consolas-y-videojuegos?size=12
+2025-08-21 01:58:40,202 [INFO] Timeout esperando productos.
+2025-08-21 01:58:40,202 [INFO] \u2705 Ciclo completado en 0:04:41.784088
+2025-08-21 01:59:40,203 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:59:43,334 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:59:43,416 [INFO] Cards detectados: 12
+2025-08-21 01:59:45,238 [INFO] Avanzando a página 2 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=2
+2025-08-21 01:59:48,216 [INFO] Procesando página 2 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:59:48,246 [INFO] Cards detectados: 12
+2025-08-21 01:59:49,748 [INFO] Avanzando a página 3 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=3
+2025-08-21 01:59:52,355 [INFO] Procesando página 3 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:59:52,375 [INFO] Cards detectados: 12
+2025-08-21 01:59:53,903 [INFO] Avanzando a página 4 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=4
+2025-08-21 01:59:57,018 [INFO] Procesando página 4 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 01:59:57,044 [INFO] Cards detectados: 12
+2025-08-21 01:59:58,631 [INFO] Avanzando a página 5 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=5
+2025-08-21 02:00:01,574 [INFO] Procesando página 5 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:01,609 [INFO] Cards detectados: 12
+2025-08-21 02:00:03,189 [INFO] Avanzando a página 6 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=6
+2025-08-21 02:00:05,379 [INFO] Procesando página 6 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:05,413 [INFO] Cards detectados: 12
+2025-08-21 02:00:06,993 [INFO] Avanzando a página 7 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=7
+2025-08-21 02:00:08,869 [INFO] Procesando página 7 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:08,929 [INFO] Cards detectados: 12
+2025-08-21 02:00:10,517 [INFO] Avanzando a página 8 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=8
+2025-08-21 02:00:13,251 [INFO] Procesando página 8 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:13,279 [INFO] Cards detectados: 12
+2025-08-21 02:00:14,824 [INFO] Avanzando a página 9 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=9
+2025-08-21 02:00:17,029 [INFO] Procesando página 9 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:17,052 [INFO] Cards detectados: 12
+2025-08-21 02:00:18,576 [INFO] Avanzando a página 10 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=10
+2025-08-21 02:00:21,607 [INFO] Procesando página 10 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:21,633 [INFO] Cards detectados: 12
+2025-08-21 02:00:23,211 [INFO] Avanzando a página 11 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=11
+2025-08-21 02:00:26,303 [INFO] Procesando página 11 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:26,322 [INFO] Cards detectados: 12
+2025-08-21 02:00:27,894 [INFO] Avanzando a página 12 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=12
+2025-08-21 02:00:30,739 [INFO] Procesando página 12 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:30,795 [INFO] Cards detectados: 12
+2025-08-21 02:00:32,376 [INFO] Avanzando a página 13 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=13
+2025-08-21 02:00:35,009 [INFO] Procesando página 13 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:35,045 [INFO] Cards detectados: 12
+2025-08-21 02:00:36,664 [INFO] Avanzando a página 14 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=14
+2025-08-21 02:00:39,072 [INFO] Procesando página 14 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:39,111 [INFO] Cards detectados: 12
+2025-08-21 02:00:40,711 [INFO] Avanzando a página 15 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=15
+2025-08-21 02:00:44,283 [INFO] Procesando página 15 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:44,315 [INFO] Cards detectados: 12
+2025-08-21 02:00:45,882 [INFO] Avanzando a página 16 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=16
+2025-08-21 02:00:49,012 [INFO] Procesando página 16 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:49,045 [INFO] Cards detectados: 12
+2025-08-21 02:00:50,897 [INFO] Avanzando a página 17 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=17
+2025-08-21 02:00:53,911 [INFO] Procesando página 17 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:53,938 [INFO] Cards detectados: 12
+2025-08-21 02:00:55,816 [INFO] Avanzando a página 18 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=18
+2025-08-21 02:00:58,563 [INFO] Procesando página 18 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:00:58,582 [INFO] Cards detectados: 12
+2025-08-21 02:01:00,392 [INFO] Avanzando a página 19 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=19
+2025-08-21 02:01:03,011 [INFO] Procesando página 19 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:03,036 [INFO] Cards detectados: 12
+2025-08-21 02:01:04,851 [INFO] Avanzando a página 20 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=20
+2025-08-21 02:01:07,932 [INFO] Procesando página 20 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:07,952 [INFO] Cards detectados: 12
+2025-08-21 02:01:09,742 [INFO] Avanzando a página 21 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=21
+2025-08-21 02:01:12,558 [INFO] Procesando página 21 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:12,583 [INFO] Cards detectados: 12
+2025-08-21 02:01:14,352 [INFO] Avanzando a página 22 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=22
+2025-08-21 02:01:17,574 [INFO] Procesando página 22 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:17,593 [INFO] Cards detectados: 12
+2025-08-21 02:01:20,017 [INFO] Avanzando a página 23 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=23
+2025-08-21 02:01:22,260 [INFO] Procesando página 23 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:22,298 [INFO] Cards detectados: 12
+2025-08-21 02:01:23,853 [INFO] Avanzando a página 24 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=24
+2025-08-21 02:01:26,659 [INFO] Procesando página 24 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:26,703 [INFO] Cards detectados: 12
+2025-08-21 02:01:28,266 [INFO] Avanzando a página 25 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=25
+2025-08-21 02:01:30,823 [INFO] Procesando página 25 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:30,852 [INFO] Cards detectados: 12
+2025-08-21 02:01:32,441 [INFO] Avanzando a página 26 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=26
+2025-08-21 02:01:34,699 [INFO] Procesando página 26 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:34,760 [INFO] Cards detectados: 12
+2025-08-21 02:01:36,384 [INFO] Avanzando a página 27 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=27
+2025-08-21 02:01:39,212 [INFO] Procesando página 27 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:39,270 [INFO] Cards detectados: 12
+2025-08-21 02:01:40,833 [INFO] Avanzando a página 28 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=28
+2025-08-21 02:01:44,237 [INFO] Procesando página 28 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:44,258 [INFO] Cards detectados: 12
+2025-08-21 02:01:45,854 [INFO] Avanzando a página 29 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=29
+2025-08-21 02:01:47,864 [INFO] Procesando página 29 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:47,934 [INFO] Cards detectados: 12
+2025-08-21 02:01:49,726 [INFO] Avanzando a página 30 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=30
+2025-08-21 02:01:52,786 [INFO] Procesando página 30 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:52,827 [INFO] Cards detectados: 12
+2025-08-21 02:01:54,463 [INFO] Avanzando a página 31 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=31
+2025-08-21 02:01:56,870 [INFO] Procesando página 31 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:01:56,913 [INFO] Cards detectados: 12
+2025-08-21 02:01:58,573 [INFO] Avanzando a página 32 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=32
+2025-08-21 02:02:01,118 [INFO] Procesando página 32 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:02:01,165 [INFO] Cards detectados: 12
+2025-08-21 02:02:02,818 [INFO] Avanzando a página 33 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=33
+2025-08-21 02:02:04,968 [INFO] Procesando página 33 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:02:04,989 [INFO] Cards detectados: 12
+2025-08-21 02:02:06,256 [WARNING] sendPhoto devolvió 400: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 338"}
+2025-08-21 02:02:08,205 [INFO] Avanzando a página 34 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=34
+2025-08-21 02:02:11,391 [INFO] Procesando página 34 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:02:11,432 [INFO] Cards detectados: 12
+2025-08-21 02:02:13,114 [INFO] Avanzando a página 35 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=35
+2025-08-21 02:02:16,059 [INFO] Procesando página 35 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:02:16,086 [INFO] Cards detectados: 12
+2025-08-21 02:02:17,725 [INFO] Avanzando a página 36 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=36
+2025-08-21 02:02:20,541 [INFO] Procesando página 36 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:02:20,576 [INFO] Cards detectados: 7
+2025-08-21 02:02:21,520 [INFO] No hay más páginas en esta categoría.
+2025-08-21 02:02:21,520 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/componentes-y-perifericos?size=12
+2025-08-21 02:02:24,011 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/componentes-y-perifericos?size=12
+2025-08-21 02:02:54,405 [INFO] Timeout esperando productos.
+2025-08-21 02:02:54,405 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/celulares-y-smartwatches?size=12
+2025-08-21 02:02:57,314 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/celulares-y-smartwatches?size=12
+2025-08-21 02:03:27,380 [INFO] Timeout esperando productos.
+2025-08-21 02:03:27,380 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/consolas-y-videojuegos?size=12
+2025-08-21 02:03:30,791 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/consolas-y-videojuegos?size=12
+2025-08-21 02:04:01,049 [INFO] Timeout esperando productos.
+2025-08-21 02:04:01,049 [INFO] \u2705 Ciclo completado en 0:04:20.845838
+2025-08-21 02:05:01,051 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:05:04,474 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:05:04,516 [INFO] Cards detectados: 12
+2025-08-21 02:05:06,265 [INFO] Avanzando a página 2 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=2
+2025-08-21 02:05:08,670 [INFO] Procesando página 2 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:05:08,738 [INFO] Cards detectados: 12
+2025-08-21 02:05:10,380 [INFO] Avanzando a página 3 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=3
+2025-08-21 02:05:13,005 [INFO] Procesando página 3 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:05:13,033 [INFO] Cards detectados: 12
+2025-08-21 02:05:14,592 [INFO] Avanzando a página 4 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=4
+2025-08-21 02:05:17,751 [INFO] Procesando página 4 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:05:17,773 [INFO] Cards detectados: 12
+2025-08-21 02:05:19,345 [INFO] Avanzando a página 5 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=5
+2025-08-21 02:05:22,625 [INFO] Procesando página 5 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:05:22,644 [INFO] Cards detectados: 12
+2025-08-21 02:05:24,313 [INFO] Avanzando a página 6 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=6
+2025-08-21 02:05:26,975 [INFO] Procesando página 6 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:05:27,022 [INFO] Cards detectados: 12
+2025-08-21 02:05:28,666 [INFO] Avanzando a página 7 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=7
+2025-08-21 02:05:31,879 [INFO] Procesando página 7 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:05:31,913 [INFO] Cards detectados: 12
+2025-08-21 02:05:33,794 [INFO] Avanzando a página 8 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=8
+2025-08-21 02:14:10,126 [INFO] \U0001f680 Bot PCFactory iniciado. Intervalo 60s, min desc 70.0%
+2025-08-21 02:14:10,174 [INFO] ====== WebDriver manager ======
+2025-08-21 02:14:11,274 [INFO] Get LATEST chromedriver version for google-chrome
+2025-08-21 02:14:11,643 [INFO] Get LATEST chromedriver version for google-chrome
+2025-08-21 02:14:11,984 [INFO] Driver [C:\Users\braue\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 02:14:13,344 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:18,505 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:18,545 [INFO] Cards detectados: 12
+2025-08-21 02:14:20,353 [INFO] Avanzando a página 2 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=2
+2025-08-21 02:14:23,042 [INFO] Procesando página 2 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:23,100 [INFO] Cards detectados: 12
+2025-08-21 02:14:24,768 [INFO] Avanzando a página 3 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=3
+2025-08-21 02:14:27,316 [INFO] Procesando página 3 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:27,352 [INFO] Cards detectados: 12
+2025-08-21 02:14:28,937 [INFO] Avanzando a página 4 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=4
+2025-08-21 02:14:30,783 [INFO] Procesando página 4 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:30,804 [INFO] Cards detectados: 12
+2025-08-21 02:14:32,438 [INFO] Avanzando a página 5 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=5
+2025-08-21 02:14:35,489 [INFO] Procesando página 5 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:35,526 [INFO] Cards detectados: 12
+2025-08-21 02:14:37,099 [INFO] Avanzando a página 6 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=6
+2025-08-21 02:14:40,078 [INFO] Procesando página 6 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:40,123 [INFO] Cards detectados: 12
+2025-08-21 02:14:41,723 [INFO] Avanzando a página 7 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=7
+2025-08-21 02:14:44,996 [INFO] Procesando página 7 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:45,027 [INFO] Cards detectados: 12
+2025-08-21 02:14:46,628 [INFO] Avanzando a página 8 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=8
+2025-08-21 02:14:48,960 [INFO] Procesando página 8 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:48,990 [INFO] Cards detectados: 12
+2025-08-21 02:14:50,573 [INFO] Avanzando a página 9 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=9
+2025-08-21 02:14:54,492 [INFO] Procesando página 9 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:54,558 [INFO] Cards detectados: 12
+2025-08-21 02:14:56,126 [INFO] Avanzando a página 10 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=10
+2025-08-21 02:14:58,808 [INFO] Procesando página 10 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:14:58,840 [INFO] Cards detectados: 12
+2025-08-21 02:15:00,395 [INFO] Avanzando a página 11 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=11
+2025-08-21 02:15:03,218 [INFO] Procesando página 11 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:03,249 [INFO] Cards detectados: 12
+2025-08-21 02:15:04,797 [INFO] Avanzando a página 12 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=12
+2025-08-21 02:15:07,413 [INFO] Procesando página 12 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:07,433 [INFO] Cards detectados: 12
+2025-08-21 02:15:08,936 [INFO] Avanzando a página 13 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=13
+2025-08-21 02:15:11,795 [INFO] Procesando página 13 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:11,845 [INFO] Cards detectados: 12
+2025-08-21 02:15:13,421 [INFO] Avanzando a página 14 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=14
+2025-08-21 02:15:15,872 [INFO] Procesando página 14 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:15,891 [INFO] Cards detectados: 12
+2025-08-21 02:15:17,560 [INFO] Avanzando a página 15 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=15
+2025-08-21 02:15:20,600 [INFO] Procesando página 15 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:20,619 [INFO] Cards detectados: 12
+2025-08-21 02:15:22,202 [INFO] Avanzando a página 16 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=16
+2025-08-21 02:15:24,506 [INFO] Procesando página 16 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:24,536 [INFO] Cards detectados: 12
+2025-08-21 02:15:26,154 [INFO] Avanzando a página 17 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=17
+2025-08-21 02:15:28,537 [INFO] Procesando página 17 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:28,557 [INFO] Cards detectados: 12
+2025-08-21 02:15:30,241 [INFO] Avanzando a página 18 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=18
+2025-08-21 02:15:32,519 [INFO] Procesando página 18 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:32,548 [INFO] Cards detectados: 12
+2025-08-21 02:15:34,224 [INFO] Avanzando a página 19 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=19
+2025-08-21 02:15:36,450 [INFO] Procesando página 19 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:36,479 [INFO] Cards detectados: 12
+2025-08-21 02:15:37,991 [INFO] Avanzando a página 20 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=20
+2025-08-21 02:15:40,777 [INFO] Procesando página 20 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:40,802 [INFO] Cards detectados: 12
+2025-08-21 02:15:42,388 [INFO] Avanzando a página 21 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=21
+2025-08-21 02:15:44,638 [INFO] Procesando página 21 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:44,696 [INFO] Cards detectados: 12
+2025-08-21 02:15:46,224 [INFO] Avanzando a página 22 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=22
+2025-08-21 02:15:48,985 [INFO] Procesando página 22 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:49,014 [INFO] Cards detectados: 12
+2025-08-21 02:15:50,545 [INFO] Avanzando a página 23 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=23
+2025-08-21 02:15:53,601 [INFO] Procesando página 23 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:53,644 [INFO] Cards detectados: 12
+2025-08-21 02:15:55,363 [INFO] Avanzando a página 24 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=24
+2025-08-21 02:15:58,102 [INFO] Procesando página 24 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:15:58,126 [INFO] Cards detectados: 12
+2025-08-21 02:15:59,833 [INFO] Avanzando a página 25 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=25
+2025-08-21 02:16:02,115 [INFO] Procesando página 25 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:02,135 [INFO] Cards detectados: 12
+2025-08-21 02:16:03,791 [INFO] Avanzando a página 26 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=26
+2025-08-21 02:16:06,394 [INFO] Procesando página 26 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:06,452 [INFO] Cards detectados: 12
+2025-08-21 02:16:08,063 [INFO] Avanzando a página 27 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=27
+2025-08-21 02:16:10,416 [INFO] Procesando página 27 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:10,500 [INFO] Cards detectados: 12
+2025-08-21 02:16:12,030 [INFO] Avanzando a página 28 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=28
+2025-08-21 02:16:14,957 [INFO] Procesando página 28 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:14,981 [INFO] Cards detectados: 12
+2025-08-21 02:16:16,535 [INFO] Avanzando a página 29 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=29
+2025-08-21 02:16:19,082 [INFO] Procesando página 29 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:19,106 [INFO] Cards detectados: 12
+2025-08-21 02:16:20,694 [INFO] Avanzando a página 30 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=30
+2025-08-21 02:16:23,033 [INFO] Procesando página 30 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:23,054 [INFO] Cards detectados: 12
+2025-08-21 02:16:24,668 [INFO] Avanzando a página 31 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=31
+2025-08-21 02:16:26,836 [INFO] Procesando página 31 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:26,856 [INFO] Cards detectados: 12
+2025-08-21 02:16:28,467 [INFO] Avanzando a página 32 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=32
+2025-08-21 02:16:31,414 [INFO] Procesando página 32 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:31,460 [INFO] Cards detectados: 12
+2025-08-21 02:16:33,154 [INFO] Avanzando a página 33 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=33
+2025-08-21 02:16:35,655 [INFO] Procesando página 33 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:35,674 [INFO] Cards detectados: 12
+2025-08-21 02:16:36,778 [WARNING] sendPhoto devolvió 400: {"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 338"}
+2025-08-21 02:16:38,695 [INFO] Avanzando a página 34 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=34
+2025-08-21 02:16:41,831 [INFO] Procesando página 34 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:41,852 [INFO] Cards detectados: 12
+2025-08-21 02:16:43,400 [INFO] Avanzando a página 35 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=35
+2025-08-21 02:16:46,615 [INFO] Procesando página 35 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:46,638 [INFO] Cards detectados: 12
+2025-08-21 02:16:48,181 [INFO] Avanzando a página 36 de 36: https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12&page=36
+2025-08-21 02:16:51,043 [INFO] Procesando página 36 de https://www.pcfactory.cl/categoria/computadores-y-tablets?size=12
+2025-08-21 02:16:51,072 [INFO] Cards detectados: 7
+2025-08-21 02:16:52,013 [INFO] No hay más páginas en esta categoría.
+2025-08-21 02:16:52,013 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:16:54,401 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:16:54,426 [INFO] Cards detectados: 12
+2025-08-21 02:16:56,018 [INFO] Avanzando a página 2 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=2
+2025-08-21 02:16:58,873 [INFO] Procesando página 2 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:16:58,896 [INFO] Cards detectados: 12
+2025-08-21 02:17:00,598 [INFO] Avanzando a página 3 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=3
+2025-08-21 02:17:03,446 [INFO] Procesando página 3 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:03,490 [INFO] Cards detectados: 12
+2025-08-21 02:17:05,003 [INFO] Avanzando a página 4 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=4
+2025-08-21 02:17:08,067 [INFO] Procesando página 4 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:08,090 [INFO] Cards detectados: 12
+2025-08-21 02:17:09,635 [INFO] Avanzando a página 5 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=5
+2025-08-21 02:17:11,996 [INFO] Procesando página 5 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:12,025 [INFO] Cards detectados: 12
+2025-08-21 02:17:13,610 [INFO] Avanzando a página 6 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=6
+2025-08-21 02:17:16,034 [INFO] Procesando página 6 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:16,077 [INFO] Cards detectados: 12
+2025-08-21 02:17:17,680 [INFO] Avanzando a página 7 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=7
+2025-08-21 02:17:19,784 [INFO] Procesando página 7 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:19,807 [INFO] Cards detectados: 12
+2025-08-21 02:17:21,439 [INFO] Avanzando a página 8 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=8
+2025-08-21 02:17:23,927 [INFO] Procesando página 8 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:23,959 [INFO] Cards detectados: 12
+2025-08-21 02:17:25,546 [INFO] Avanzando a página 9 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=9
+2025-08-21 02:17:28,653 [INFO] Procesando página 9 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:28,674 [INFO] Cards detectados: 12
+2025-08-21 02:17:30,322 [INFO] Avanzando a página 10 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=10
+2025-08-21 02:17:32,938 [INFO] Procesando página 10 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:32,961 [INFO] Cards detectados: 12
+2025-08-21 02:17:34,775 [INFO] Avanzando a página 11 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=11
+2025-08-21 02:17:37,861 [INFO] Procesando página 11 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:37,886 [INFO] Cards detectados: 12
+2025-08-21 02:17:39,443 [INFO] Avanzando a página 12 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=12
+2025-08-21 02:17:42,492 [INFO] Procesando página 12 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:42,540 [INFO] Cards detectados: 12
+2025-08-21 02:17:44,251 [INFO] Avanzando a página 13 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=13
+2025-08-21 02:17:47,323 [INFO] Procesando página 13 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:47,353 [INFO] Cards detectados: 12
+2025-08-21 02:17:49,017 [INFO] Avanzando a página 14 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=14
+2025-08-21 02:17:51,919 [INFO] Procesando página 14 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:51,946 [INFO] Cards detectados: 12
+2025-08-21 02:17:53,537 [INFO] Avanzando a página 15 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=15
+2025-08-21 02:17:56,333 [INFO] Procesando página 15 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:17:56,375 [INFO] Cards detectados: 12
+2025-08-21 02:17:58,011 [INFO] Avanzando a página 16 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=16
+2025-08-21 02:18:00,984 [INFO] Procesando página 16 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:18:01,003 [INFO] Cards detectados: 12
+2025-08-21 02:18:02,643 [INFO] Avanzando a página 17 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=17
+2025-08-21 02:18:06,334 [INFO] Procesando página 17 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:18:06,356 [INFO] Cards detectados: 12
+2025-08-21 02:18:08,101 [INFO] Avanzando a página 18 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=18
+2025-08-21 02:18:10,162 [INFO] Procesando página 18 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:18:10,184 [INFO] Cards detectados: 12
+2025-08-21 02:18:12,466 [INFO] Avanzando a página 19 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=19
+2025-08-21 02:18:15,424 [INFO] Procesando página 19 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:18:15,470 [INFO] Cards detectados: 12
+2025-08-21 02:18:17,169 [INFO] Avanzando a página 20 de 20: https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12&page=20
+2025-08-21 02:18:20,520 [INFO] Procesando página 20 de https://www.pcfactory.cl/categoria/partes-y-piezas-componentes?size=12
+2025-08-21 02:18:20,538 [INFO] Cards detectados: 8
+2025-08-21 02:18:21,844 [INFO] No hay más páginas en esta categoría.
+2025-08-21 02:18:21,844 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:18:24,270 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:18:24,301 [INFO] Cards detectados: 12
+2025-08-21 02:18:25,948 [INFO] Avanzando a página 2 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=2
+2025-08-21 02:18:28,373 [INFO] Procesando página 2 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:18:28,400 [INFO] Cards detectados: 12
+2025-08-21 02:18:29,988 [INFO] Avanzando a página 3 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=3
+2025-08-21 02:18:31,983 [INFO] Procesando página 3 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:18:32,015 [INFO] Cards detectados: 12
+2025-08-21 02:18:33,639 [INFO] Avanzando a página 4 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=4
+2025-08-21 02:18:36,732 [INFO] Procesando página 4 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:18:36,757 [INFO] Cards detectados: 12
+2025-08-21 02:18:38,438 [INFO] Avanzando a página 5 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=5
+2025-08-21 02:18:42,030 [INFO] Procesando página 5 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:18:42,064 [INFO] Cards detectados: 12
+2025-08-21 02:18:43,747 [INFO] Avanzando a página 6 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=6
+2025-08-21 02:18:46,953 [INFO] Procesando página 6 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:18:46,974 [INFO] Cards detectados: 12
+2025-08-21 02:18:48,735 [INFO] Avanzando a página 7 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=7
+2025-08-21 02:18:51,651 [INFO] Procesando página 7 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:18:51,690 [INFO] Cards detectados: 12
+2025-08-21 02:18:53,278 [INFO] Avanzando a página 8 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=8
+2025-08-21 02:18:56,514 [INFO] Procesando página 8 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:18:56,556 [INFO] Cards detectados: 12
+2025-08-21 02:18:58,582 [INFO] Avanzando a página 9 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=9
+2025-08-21 02:19:02,016 [INFO] Procesando página 9 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:19:02,035 [INFO] Cards detectados: 12
+2025-08-21 02:19:03,901 [INFO] Avanzando a página 10 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=10
+2025-08-21 02:19:06,459 [INFO] Procesando página 10 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:19:06,523 [INFO] Cards detectados: 12
+2025-08-21 02:19:08,330 [INFO] Avanzando a página 11 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=11
+2025-08-21 02:19:11,854 [INFO] Procesando página 11 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:19:11,882 [INFO] Cards detectados: 12
+2025-08-21 02:19:13,777 [INFO] Avanzando a página 12 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=12
+2025-08-21 02:19:16,665 [INFO] Procesando página 12 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:19:16,716 [INFO] Cards detectados: 12
+2025-08-21 02:19:18,568 [INFO] Avanzando a página 13 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=13
+2025-08-21 02:19:21,359 [INFO] Procesando página 13 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:19:21,401 [INFO] Cards detectados: 12
+2025-08-21 02:19:24,795 [INFO] Avanzando a página 14 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=14
+2025-08-21 02:19:27,586 [INFO] Procesando página 14 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:19:27,609 [INFO] Cards detectados: 12
+2025-08-21 02:19:29,344 [INFO] Avanzando a página 15 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=15
+2025-08-21 02:19:31,912 [INFO] Procesando página 15 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:19:31,930 [INFO] Cards detectados: 12
+2025-08-21 02:19:33,611 [INFO] Avanzando a página 16 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=16
+2025-08-21 02:19:37,132 [INFO] Procesando página 16 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:19:37,190 [INFO] Cards detectados: 12
+2025-08-21 02:19:38,934 [INFO] Avanzando a página 17 de 17: https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12&page=17
+2025-08-21 02:19:41,307 [INFO] Procesando página 17 de https://www.pcfactory.cl/categoria/smartphones-y-wearables?size=12
+2025-08-21 02:19:41,325 [INFO] Cards detectados: 7
+2025-08-21 02:19:42,384 [INFO] No hay más páginas en esta categoría.
+2025-08-21 02:19:42,384 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12
+2025-08-21 02:19:45,331 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12
+2025-08-21 02:19:45,362 [INFO] Cards detectados: 12
+2025-08-21 02:19:47,091 [INFO] Avanzando a página 2 de 7: https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12&page=2
+2025-08-21 02:19:50,039 [INFO] Procesando página 2 de https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12
+2025-08-21 02:19:50,072 [INFO] Cards detectados: 12
+2025-08-21 02:19:51,794 [INFO] Avanzando a página 3 de 7: https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12&page=3
+2025-08-21 02:19:54,573 [INFO] Procesando página 3 de https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12
+2025-08-21 02:19:54,602 [INFO] Cards detectados: 12
+2025-08-21 02:19:56,254 [INFO] Avanzando a página 4 de 7: https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12&page=4
+2025-08-21 02:19:58,289 [INFO] Procesando página 4 de https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12
+2025-08-21 02:19:58,342 [INFO] Cards detectados: 12
+2025-08-21 02:20:00,079 [INFO] Avanzando a página 5 de 7: https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12&page=5
+2025-08-21 02:20:03,177 [INFO] Procesando página 5 de https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12
+2025-08-21 02:20:03,201 [INFO] Cards detectados: 12
+2025-08-21 02:20:04,917 [INFO] Avanzando a página 6 de 7: https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12&page=6
+2025-08-21 02:20:07,309 [INFO] Procesando página 6 de https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12
+2025-08-21 02:20:07,329 [INFO] Cards detectados: 12
+2025-08-21 02:20:09,056 [INFO] Avanzando a página 7 de 7: https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12&page=7
+2025-08-21 02:20:12,076 [INFO] Procesando página 7 de https://www.pcfactory.cl/categoria/gamer-y-poder-grafico?size=12
+2025-08-21 02:20:12,133 [INFO] Cards detectados: 10
+2025-08-21 02:20:14,021 [INFO] No hay más páginas en esta categoría.
+2025-08-21 02:20:14,021 [INFO] Scraping categoría: https://www.pcfactory.cl/categoria/ups-energia-y-energia-solar?size=12
+2025-08-21 02:20:16,938 [INFO] Procesando página 1 de https://www.pcfactory.cl/categoria/ups-energia-y-energia-solar?size=12
+2025-08-21 02:20:16,957 [INFO] Cards detectados: 12
+2025-08-21 02:20:18,744 [INFO] Avanzando a página 2 de 8: https://www.pcfactory.cl/categoria/ups-energia-y-energia-solar?size=12&page=2
+2025-08-21 02:20:22,624 [INFO] Procesando página 2 de https://www.pcfactory.cl/categoria/ups-energia-y-energia-solar?size=12
+2025-08-21 02:20:22,653 [INFO] Cards detectados: 12
+2025-08-21 02:20:24,413 [INFO] Avanzando a página 3 de 8: https://www.pcfactory.cl/categoria/ups-energia-y-energia-solar?size=12&page=3
+2025-08-21 02:20:27,530 [INFO] Procesando página 3 de https://www.pcfactory.cl/categoria/ups-energia-y-energia-solar?size=12
+2025-08-21 02:20:27,550 [INFO] Cards detectados: 12
+2025-08-21 02:20:29,267 [INFO] Avanzando a página 4 de 8: https://www.pcfactory.cl/categoria/ups-energia-y-energia-solar?size=12&page=4
+2025-08-21 02:20:32,007 [INFO] Procesando página 4 de https://www.pcfactory.cl/categoria/ups-energia-y-energia-solar?size=12
+2025-08-21 02:20:32,052 [INFO] Cards detectados: 12
+2025-08-21 02:20:33,857 [INFO] Avanzando a página 5 de 8: https://www.pcfactory.cl/categoria/ups-energia-y-energia-solar?size=12&page=5
+2025-08-21 02:20:36,526 [INFO] Procesando página 5 de https://www.pcfactory.cl/categoria/ups-energia-y-energia-solar?size=12
+2025-08-21 02:20:36,576 [INFO] Cards detectados: 12
